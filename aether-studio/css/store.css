@@ -683,13 +683,13 @@ button, input, select, textarea { font-family: inherit; }
   overflow-y: auto;
 }
 .modal-card {
-  width: min(980px, 100%);
-  max-height: 92vh;
+  width: min(1040px, 100%);
+  max-height: 94vh;
   overflow-y: auto;
   background: #141418;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 2rem;
+  padding: 1.65rem 1.85rem;
   position: relative;
   box-shadow: var(--shadow);
 }
@@ -732,30 +732,30 @@ button, input, select, textarea { font-family: inherit; }
 .checkout-grid {
   display: grid;
   grid-template-columns: 1.25fr 0.9fr;
-  gap: 2rem;
+  gap: 1.5rem;
   align-items: start;
 }
 .checkout-panel {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 1.5rem;
+  padding: 1.25rem;
 }
-.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
-.form-group { margin-bottom: 0.95rem; }
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.form-group { margin-bottom: 0.72rem; }
 .form-group label {
   display: block;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
   font-weight: 600;
 }
-.payment-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.55rem; margin-bottom: 1rem; }
+.payment-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.55rem; margin-bottom: 0.75rem; }
 .payment-tab {
   background: #111115;
   border: 1px solid var(--border);
   color: var(--text-muted);
-  padding: 0.7rem 0.5rem;
+  padding: 0.62rem 0.5rem;
   border-radius: var(--radius-sm);
   font-size: 0.78rem;
   font-weight: 600;
@@ -771,15 +771,19 @@ button, input, select, textarea { font-family: inherit; }
   background: #101014;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 1rem;
-  margin-bottom: 1.1rem;
-  font-size: 0.86rem;
+  padding: 0.85rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.84rem;
 }
 .summary-line {
   display: flex;
   justify-content: space-between;
+  gap: 1rem;
   font-size: 0.9rem;
   padding: 0.42rem 0;
+}
+.summary-line > *:last-child {
+  white-space: nowrap;
 }
 .summary-total {
   border-top: 1px solid var(--border);
