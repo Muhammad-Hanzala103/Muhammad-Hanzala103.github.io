@@ -3,7 +3,7 @@
 **Student:** Muhammad Hanzala  
 **Roll Number:** `232201020`  
 **Class:** BS CS 7A  
-**University:** Xcit  
+**University:** Dr. A. Q. Khan Institute of Computer Sciences and Information Technology (KICSIT)  
 **Instructor:** Sir Muhammad Usama Asif (`muhammed.usamaasif@gmail.com`)  
 
 ## Live Storefront & Credentials

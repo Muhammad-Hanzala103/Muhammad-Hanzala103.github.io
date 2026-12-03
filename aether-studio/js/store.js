@@ -10,7 +10,7 @@ const STORE_CONFIG = {
     name: "Muhammad Hanzala",
     rollNumber: "232201020",
     className: "BS CS 7A",
-    university: "Xcit",
+    university: "Dr. A. Q. Khan Institute of Computer Sciences and Information Technology (KICSIT)",
     instructor: "Sir Muhammad Usama Asif",
     instructorEmail: "muhammed.usamaasif@gmail.com"
   }

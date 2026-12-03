@@ -6,7 +6,7 @@
     "color_text": "#F4F1EA",
     "brand_tagline": "Precision Acoustic & Minimalist Workspace Hardware",
     "free_shipping_threshold": "25000",
-    "student_meta": "Muhammad Hanzala | Roll No: 232201020 | BS CS 7A | Xcit",
+    "student_meta": "Muhammad Hanzala | Roll No: 232201020 | BS CS 7A | KICSIT",
     "sections": {
       "announcement-bar": {
         "type": "announcement-bar",
@@ -25,7 +25,7 @@
       "footer": {
         "type": "footer",
         "settings": {
-          "copyright_text": "Aether Studio Commerce — Built by Muhammad Hanzala (232201020, BS CS 7A, Xcit)"
+          "copyright_text": "Aether Studio Commerce — Built by Muhammad Hanzala (232201020, BS CS 7A, KICSIT)"
         }
       }
     },
