@@ -1,0 +1,22 @@
+<section class="contact-section container">
+  <h2>Direct Studio Concierge</h2>
+  {% form 'contact' %}
+    {% if form.posted_successfully? %}
+      <div class="alert-success">Thank you. Our Islamabad studio team will reply within 24 hours.</div>
+    {% endif %}
+    {{ form.errors | default_errors }}
+    <div class="form-grid">
+      <input type="text" name="contact[name]" placeholder="Full Name" required>
+      <input type="email" name="contact[email]" placeholder="Email Address" required>
+      <textarea name="contact[body]" rows="5" placeholder="How can we assist you?" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </div>
+  {% endform %}
+</section>
+
+{% schema %}
+{
+  "name": "Contact Form",
+  "settings": []
+}
+{% endschema %}

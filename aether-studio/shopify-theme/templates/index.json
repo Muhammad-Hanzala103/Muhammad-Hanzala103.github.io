@@ -1,0 +1,7 @@
+{
+  "sections": {
+    "hero": { "type": "hero-banner" },
+    "featured": { "type": "featured-collection", "settings": { "title": "Signature Hardware", "products_to_show": 6 } }
+  },
+  "order": ["hero", "featured"]
+}

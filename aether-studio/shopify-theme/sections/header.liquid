@@ -1,0 +1,25 @@
+<header class="site-header">
+  <div class="container header-grid">
+    <a href="{{ routes.root_url }}" class="brand-logo">{{ section.settings.logo_text | default: shop.name }}</a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      {% for link in linklists[section.settings.menu].links %}
+        <a href="{{ link.url }}" class="nav-link {% if link.active %}is-active{% endif %}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+    <div class="header-actions">
+      <a href="{{ routes.cart_url }}" class="cart-trigger" aria-label="Cart">
+        Cart (<span id="CartCount">{{ cart.item_count }}</span>)
+      </a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "text", "id": "logo_text", "label": "Logo Text", "default": "AETHER STUDIO" },
+    { "type": "link_list", "id": "menu", "label": "Navigation Menu", "default": "main-menu" }
+  ]
+}
+{% endschema %}

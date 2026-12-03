@@ -1,0 +1,4 @@
+{
+  "sections": { "featured": { "type": "featured-collection", "settings": { "title": "All Instruments", "products_to_show": 12 } } },
+  "order": ["featured"]
+}

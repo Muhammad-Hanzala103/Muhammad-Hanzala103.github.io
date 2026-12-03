@@ -1,0 +1,49 @@
+<section class="collection-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>{{ section.settings.title }}</h2>
+      <a href="{{ collections[section.settings.collection].url | default: routes.all_products_collection_url }}" class="link-arrow">View All</a>
+    </div>
+    <div class="product-grid">
+      {% assign target_collection = collections[section.settings.collection] | default: collections.all %}
+      {% for product in target_collection.products limit: section.settings.products_to_show %}
+        <article class="product-card">
+          <a href="{{ product.url }}" class="product-media">
+            {{ product.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: product.title }}
+            {% if product.compare_at_price > product.price %}
+              <span class="badge-sale">Save</span>
+            {% endif %}
+          </a>
+          <div class="product-info">
+            <span class="product-type">{{ product.type }}</span>
+            <h3><a href="{{ product.url }}">{{ product.title }}</a></h3>
+            <div class="product-price">
+              <span>{{ product.price | money }}</span>
+              {% if product.compare_at_price > product.price %}
+                <s>{{ product.compare_at_price | money }}</s>
+              {% endif %}
+            </div>
+            {% form 'product', product %}
+              <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+              <button type="submit" class="btn btn-secondary" {% unless product.available %}disabled{% endunless %}>
+                {% if product.available %}Add to Cart{% else %}Sold Out{% endif %}
+              </button>
+            {% endform %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Collection",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Heading", "default": "Signature Instruments" },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "range", "id": "products_to_show", "min": 4, "max": 12, "step": 1, "default": 6, "label": "Products to show" }
+  ],
+  "presets": [{ "name": "Featured Collection" }]
+}
+{% endschema %}

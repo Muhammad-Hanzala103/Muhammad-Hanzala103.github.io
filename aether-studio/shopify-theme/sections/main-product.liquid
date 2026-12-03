@@ -1,0 +1,46 @@
+<section class="product-detail-section container">
+  <div class="product-detail-grid">
+    <div class="product-gallery">
+      {{ product.featured_image | image_url: width: 1200 | image_tag: alt: product.title }}
+    </div>
+    <div class="product-summary">
+      <span class="product-type">{{ product.type }}</span>
+      <h1>{{ product.title }}</h1>
+      <div class="product-price-lg">
+        <span>{{ product.selected_or_first_available_variant.price | money }}</span>
+        {% if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
+          <s>{{ product.selected_or_first_available_variant.compare_at_price | money }}</s>
+        {% endif %}
+      </div>
+      <div class="product-description">{{ product.description }}</div>
+      {% form 'product', product %}
+        {% unless product.has_only_default_variant %}
+          <label for="ProductSelect">Select Option</label>
+          <select id="ProductSelect" name="id" class="variant-select">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}" {% if variant == product.selected_or_first_available_variant %}selected{% endif %} {% unless variant.available %}disabled{% endunless %}>
+                {{ variant.title }} &mdash; {{ variant.price | money }}
+              </option>
+            {% endfor %}
+          </select>
+        {% else %}
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        {% endunless %}
+        <div class="qty-buy-row">
+          <input type="number" name="quantity" value="1" min="1" class="qty-input" aria-label="Quantity">
+          <button type="submit" name="add" class="btn btn-primary" {% unless product.available %}disabled{% endunless %}>
+            {% if product.available %}Add to Bag{% else %}Sold Out{% endif %}
+          </button>
+        </div>
+        {{ form | payment_button }}
+      {% endform %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Main Product",
+  "settings": []
+}
+{% endschema %}

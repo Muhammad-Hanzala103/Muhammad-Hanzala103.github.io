@@ -1,0 +1,34 @@
+{
+  "current": {
+    "color_background": "#0E0E10",
+    "color_surface": "#18181C",
+    "color_accent": "#C88A5B",
+    "color_text": "#F4F1EA",
+    "brand_tagline": "Precision Acoustic & Minimalist Workspace Hardware",
+    "free_shipping_threshold": "25000",
+    "student_meta": "Muhammad Hanzala | Roll No: 232201020 | BS CS 7A | Xcit",
+    "sections": {
+      "announcement-bar": {
+        "type": "announcement-bar",
+        "settings": {
+          "text": "COMPLIMENTARY EXPRESS SHIPPING OVER RS 25,000 | USE CODE XCIT10 FOR 10% OFF",
+          "enabled": true
+        }
+      },
+      "header": {
+        "type": "header",
+        "settings": {
+          "logo_text": "AETHER STUDIO",
+          "menu": "main-menu"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "settings": {
+          "copyright_text": "Aether Studio Commerce — Built by Muhammad Hanzala (232201020, BS CS 7A, Xcit)"
+        }
+      }
+    },
+    "content_for_index": []
+  }
+}

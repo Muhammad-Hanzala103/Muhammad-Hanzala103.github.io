@@ -1,0 +1,17 @@
+{% if section.settings.enabled %}
+<div class="announcement-bar" role="region" aria-label="Announcement">
+  <div class="container announcement-inner">
+    <p>{{ section.settings.text | escape }}</p>
+  </div>
+</div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "settings": [
+    { "type": "checkbox", "id": "enabled", "label": "Show announcement", "default": true },
+    { "type": "text", "id": "text", "label": "Text", "default": "COMPLIMENTARY EXPRESS SHIPPING OVER RS 25,000 | USE CODE XCIT10 FOR 10% OFF" }
+  ]
+}
+{% endschema %}

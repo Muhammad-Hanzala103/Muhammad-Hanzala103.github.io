@@ -1,0 +1,62 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Aether Studio OS 2.0",
+    "theme_version": "2.4.0",
+    "theme_author": "Muhammad Hanzala (Roll No: 232201020 - BS CS 7A, Xcit)",
+    "theme_documentation_url": "https://github.com/Muhammad-Hanzala103",
+    "theme_support_email": "concierge@aetherstudio.pk"
+  },
+  {
+    "name": "Brand Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "Background",
+        "default": "#0E0E10"
+      },
+      {
+        "type": "color",
+        "id": "color_surface",
+        "label": "Card Surface",
+        "default": "#18181C"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Bronze Accent",
+        "default": "#C88A5B"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Primary Text",
+        "default": "#F4F1EA"
+      }
+    ]
+  },
+  {
+    "name": "Storefront Metadata",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_tagline",
+        "label": "Brand Tagline",
+        "default": "Precision Acoustic & Minimalist Workspace Hardware"
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_threshold",
+        "label": "Free Shipping Threshold (PKR)",
+        "default": "25000"
+      },
+      {
+        "type": "text",
+        "id": "student_meta",
+        "label": "Developer Attribution",
+        "default": "Muhammad Hanzala | Roll No: 232201020 | BS CS 7A | Xcit"
+      }
+    ]
+  }
+]

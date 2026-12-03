@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether Studio | Precision Acoustic &amp; Minimalist Desk Hardware</title>
+  <meta name="description" content="Aether Studio Shopify Storefront — Architectural desk gear, ANC wireless headphones, CNC mechanical keyboards, and walnut MagSafe charging docks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+
+  <!-- STOREFRONT PASSWORD GATE -->
+  <div id="password-gate" class="password-gate">
+    <div class="password-card">
+      <div class="password-badge">Shopify Storefront Protection</div>
+      <h1>AETHER STUDIO</h1>
+      <div class="password-domain">aether-studio-232201020.myshopify.com</div>
+      <p class="desc">This storefront is currently password protected for academic evaluation &amp; private release. Enter your store access password to continue.</p>
+      <form id="password-form" class="password-form">
+        <input id="store-password-input" type="password" class="input-field" placeholder="Enter storefront password" autocomplete="off" required>
+        <div id="password-error" class="password-error"></div>
+        <button type="submit" class="btn btn-primary btn-full">Enter Storefront</button>
+      </form>
+      <div class="password-footer">
+        <strong>Developer &amp; Student Verification</strong><br>
+        Muhammad Hanzala &bull; Roll No: 232201020 &bull; BS CS 7A &bull; Xcit
+      </div>
+    </div>
+  </div>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    Complimentary Express Shipping Over Rs 25,000 &nbsp;|&nbsp; Use Code <strong>XCIT10</strong> for 10% Off &nbsp;|&nbsp; Cash on Delivery &amp; Card Checkout Live
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" onclick="navigateTo('home'); return false;">
+        <div class="brand-emblem">AS</div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">AETHER STUDIO</span>
+          <span class="brand-sub">Hardware Atelier</span>
+        </div>
+      </a>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="Main Navigation">
+        <button class="nav-link active" data-nav="home" onclick="navigateTo('home')">Home</button>
+        <button class="nav-link" data-nav="shop" onclick="navigateTo('shop')">Shop</button>
+        <button class="nav-link" data-nav="about" onclick="navigateTo('about')">About</button>
+        <button class="nav-link" data-nav="contact" onclick="navigateTo('contact')">Contact</button>
+        <button class="nav-link" data-nav="shipping" onclick="navigateTo('shipping')">Shipping &amp; Returns</button>
+        <button class="nav-link" data-nav="faq" onclick="navigateTo('faq')">FAQ</button>
+      </nav>
+
+      <div class="header-controls">
+        <button id="currency-btn" class="pill-btn" onclick="toggleCurrency()" title="Switch Currency">PKR</button>
+        <button class="pill-btn" onclick="lockStorefront()" title="Test Storefront Password Lock">Lock</button>
+        <button class="pill-btn cart-btn" onclick="openCartDrawer()">
+          Bag <span id="header-cart-count" class="cart-badge">0</span>
+        </button>
+        <button class="pill-btn mobile-menu-toggle" onclick="document.getElementById('primary-nav').classList.toggle('open')">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE 1: HOME -->
+    <section class="page-view" data-page="home">
+      <div class="hero">
+        <img src="assets/hero-banner.jpg" alt="Aether Studio dark walnut desk setup" class="hero-bg">
+        <div class="hero-scrim"></div>
+        <div class="container hero-content">
+          <span class="eyebrow">Collection 04 // Architectural Workspace Hardware</span>
+          <h1 class="hero-title">Instruments for Focused Creation.</h1>
+          <p class="hero-desc">CNC-machined titanium acoustics, gasket-mounted mechanical keyboards, solid American walnut MagSafe docks, and CRI 97+ architectural lighting crafted for modern studios.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="navigateTo('shop')">Explore Collection</button>
+            <button class="btn btn-outline" onclick="openProductModal('prod-bundle')">Shop Desk Bundle &bull; Save Rs 19,200</button>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><strong>6 Instruments</strong><span>Custom Studio Photography</span></div>
+            <div class="metric"><strong>COD &amp; Card</strong><span>Full Checkout Flow</span></div>
+            <div class="metric"><strong>2-Year Warranty</strong><span>Nationwide Express Dispatch</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillars-strip">
+        <div class="container pillars-grid">
+          <div class="pillar-item"><strong>Aerospace 6063 Aluminum</strong><span>Precision CNC-milled housings with anodized finishes</span></div>
+          <div class="pillar-item"><strong>Nationwide COD &amp; IBFT</strong><span>Cash on Delivery, Test Card &amp; Bank Transfer cash-out</span></div>
+          <div class="pillar-item"><strong>Free Express Over Rs 25K</strong><span>2–4 business day insured courier across Pakistan</span></div>
+          <div class="pillar-item"><strong>Roll No: 232201020</strong><span>BS CS 7A &bull; Xcit E-Commerce Storefront</span></div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Curated Lineup</span>
+              <h2>Signature Studio Instruments</h2>
+              <p class="section-sub">Every object is engineered from honest materials—brushed titanium, FSC black walnut, and full-grain leather—with bespoke studio photography.</p>
+            </div>
+            <button class="btn btn-secondary" onclick="navigateTo('shop')">View Full Catalog &rarr;</button>
+          </div>
+          <div id="featured-grid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container split-grid">
+          <div class="split-media">
+            <img src="assets/product-lamp.jpg" alt="Lumen Cantilevered Studio Desk Lamp">
+          </div>
+          <div>
+            <span class="eyebrow">Acoustic &amp; Ergonomic Craft</span>
+            <h2 style="font-family:var(--font-serif);font-size:2.6rem;font-weight:400;margin:0 0 1rem;line-height:1.1;">Designed Without Visual Noise.</h2>
+            <p style="color:var(--text-muted);">Aether Studio eliminates tangled cables and plastic clutter. Every piece pairs magnetically and acoustically so your desk becomes a calm environment for deep engineering and creative work.</p>
+            <ul class="spec-list">
+              <li><span class="spec-dot"></span><span><strong>40mm Beryllium Transducers:</strong> Studio reference tuning with -45dB adaptive ANC.</span></li>
+              <li><span class="spec-dot"></span><span><strong>Qi2 15W Magnetic Power:</strong> Solid walnut block routes 3 devices from one USB-C cable.</span></li>
+              <li><span class="spec-dot"></span><span><strong>CRI 97+ True Optics:</strong> Flicker-free architectural task lighting with stepless dimming.</span></li>
+            </ul>
+            <button class="btn btn-primary" onclick="navigateTo('about')">Read Our Studio Story</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Verified Buyers</span>
+              <h2>Trusted by Engineers &amp; Designers</h2>
+            </div>
+          </div>
+          <div class="cards-3">
+            <div class="info-card">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <h3>"Soundstage rivals flagship studio monitors."</h3>
+              <p>Ordered the Aether One ANC via Cash on Delivery to Lahore. Arrived in 48 hours in matte obsidian packaging — build quality is unreal.</p>
+              <p style="margin-top:0.8rem;color:var(--accent-light);font-weight:600;font-size:0.8rem;">&mdash; Hamza Siddiqui, Islamabad</p>
+            </div>
+            <div class="info-card">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <h3>"The Tactile-75 aluminum chassis feels indestructible."</h3>
+              <p>The bronze rotary encoder and terracotta PBT caps transformed my coding setup. Checkout and XCIT10 promo code worked seamlessly.</p>
+              <p style="margin-top:0.8rem;color:var(--accent-light);font-weight:600;font-size:0.8rem;">&mdash; Ayesha Khan, Karachi</p>
+            </div>
+            <div class="info-card">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <h3>"Zero cable mess on my walnut desk."</h3>
+              <p>Picked up the Complete Ecosystem Bundle. Free insured express delivery and instant stock tracking from order confirmation.</p>
+              <p style="margin-top:0.8rem;color:var(--accent-light);font-weight:600;font-size:0.8rem;">&mdash; Bilal Mehmood, Rawalpindi</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 2: SHOP / CATALOG -->
+    <section class="page-view hidden" data-page="shop">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Catalog // All Products</span>
+          <h1>Studio Hardware Collection</h1>
+          <p class="section-sub">Filter by discipline, inspect technical variants, and add instruments directly to your Studio Bag.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="catalog-controls">
+            <div class="filter-pills">
+              <button class="filter-pill active" data-cat="All" onclick="setCategoryFilter('All')">All (6)</button>
+              <button class="filter-pill" data-cat="Audio" onclick="setCategoryFilter('Audio')">Audio</button>
+              <button class="filter-pill" data-cat="Workspace" onclick="setCategoryFilter('Workspace')">Workspace</button>
+              <button class="filter-pill" data-cat="Charging" onclick="setCategoryFilter('Charging')">Charging</button>
+              <button class="filter-pill" data-cat="Lighting" onclick="setCategoryFilter('Lighting')">Lighting</button>
+              <button class="filter-pill" data-cat="Everyday Carry" onclick="setCategoryFilter('Everyday Carry')">Everyday Carry</button>
+              <button class="filter-pill" data-cat="Bundles" onclick="setCategoryFilter('Bundles')">Bundles</button>
+            </div>
+            <div class="search-sort-group">
+              <input id="catalog-search" type="search" class="input-field" placeholder="Search SKU or product...">
+              <select id="catalog-sort" class="input-field">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+          <div id="catalog-grid" class="product-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 3: ABOUT US -->
+    <section class="page-view hidden" data-page="about">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Our Craft &amp; Identity</span>
+          <h1>About Aether Studio</h1>
+          <p class="section-sub">Architectural acoustic and desk instruments built for engineers, designers, and focused creators.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container split-grid">
+          <div class="split-media">
+            <img src="assets/product-folio.jpg" alt="Vesper Full-Grain Leather Tech Folio">
+          </div>
+          <div>
+            <span class="eyebrow">Design Philosophy</span>
+            <h2 style="font-family:var(--font-serif);font-size:2.4rem;font-weight:400;margin:0 0 1rem;">Honest Materials. Zero Compromise.</h2>
+            <p style="color:var(--text-muted);">Founded as a direct-to-consumer (D2C) Shopify flagship experience, Aether Studio removes wholesale markups to bring precision CNC-machined 6063 aluminum, FSC-certified American black walnut, and vegetable-tanned Italian leather straight to your studio.</p>
+            <p style="color:var(--text-muted);margin-top:0.9rem;">Every product image on our storefront is bespoke studio-rendered to showcase genuine textures, lighting falloff, and hardware craftsmanship without generic stock imagery.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Academic Submission Credentials</span>
+              <h2>Store Ownership &amp; Verification</h2>
+            </div>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr><th>Credential Field</th><th>Official Submission Value</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Student Full Name</strong></td><td>Muhammad Hanzala</td></tr>
+              <tr><td><strong>Roll Number</strong></td><td>232201020</td></tr>
+              <tr><td><strong>Class &amp; Degree</strong></td><td>BS CS 7A (Bachelor of Science in Computer Science)</td></tr>
+              <tr><td><strong>University</strong></td><td>Xcit</td></tr>
+              <tr><td><strong>Course Instructor</strong></td><td>Sir Muhammad Usama Asif (muhammed.usamaasif@gmail.com)</td></tr>
+              <tr><td><strong>Shopify Store Domain</strong></td><td>aether-studio-232201020.myshopify.com &nbsp;|&nbsp; Live Preview: muhammad-hanzala103.github.io/aether-studio</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 4: CONTACT US -->
+    <section class="page-view hidden" data-page="contact">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Studio Concierge</span>
+          <h1>Contact Us</h1>
+          <p class="section-sub">Questions on bulk studio orders, warranty registration, or custom setups? Reach our Islamabad flagship team directly.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container checkout-grid">
+          <div class="checkout-panel">
+            <h3 style="margin-top:0;">Send a Concierge Message</h3>
+            <form id="contact-form">
+              <div class="form-row-2">
+                <div class="form-group"><label>Full Name</label><input type="text" class="input-field" placeholder="Muhammad Hanzala" required></div>
+                <div class="form-group"><label>Email Address</label><input type="email" class="input-field" placeholder="name@example.com" required></div>
+              </div>
+              <div class="form-group"><label>Subject</label><input type="text" class="input-field" placeholder="Product inquiry or order support" required></div>
+              <div class="form-group"><label>Message</label><textarea rows="4" class="input-field" placeholder="Tell us how we can assist..." required></textarea></div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div id="contact-status" class="hidden" style="margin-top:1rem;color:var(--success);font-weight:600;font-size:0.9rem;"></div>
+            </form>
+          </div>
+          <div style="display:grid;gap:1.1rem;">
+            <div class="info-card">
+              <h3>Flagship Listening Room</h3>
+              <p>Suite 14, Kohsar Plaza, F-6 Markaz, Islamabad, Pakistan</p>
+            </div>
+            <div class="info-card">
+              <h3>Direct Concierge</h3>
+              <p>Email: concierge@aetherstudio.pk<br>Phone: +92 311 2322010<br>Hours: Mon &ndash; Sat, 10:00 AM &ndash; 8:00 PM PKT</p>
+            </div>
+            <div class="info-card">
+              <h3>Faculty Submission Contact</h3>
+              <p>Prepared for Sir Muhammad Usama Asif (muhammed.usamaasif@gmail.com)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 5: SHIPPING & RETURNS -->
+    <section class="page-view hidden" data-page="shipping">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Logistics &amp; Warranty</span>
+          <h1>Shipping &amp; Returns Policy</h1>
+          <p class="section-sub">Insured nationwide delivery across Pakistan with transparent 14-day returns and 2-year hardware coverage.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <table class="data-table" style="margin-bottom:2rem;">
+            <thead>
+              <tr><th>Shipping Tier</th><th>Estimated Transit</th><th>Rate</th><th>Eligibility</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Complimentary Nationwide Express</strong></td><td>2 &ndash; 4 Business Days</td><td>Free (Rs 0)</td><td>Orders Rs 25,000 and above</td></tr>
+              <tr><td><strong>Standard Insured Courier</strong></td><td>2 &ndash; 4 Business Days</td><td>Rs 450</td><td>Orders under Rs 25,000</td></tr>
+              <tr><td><strong>Priority Air Express</strong></td><td>24 &ndash; 48 Hours</td><td>Rs 950</td><td>Islamabad, Lahore, Karachi &amp; Major Cities</td></tr>
+            </tbody>
+          </table>
+          <div class="cards-2">
+            <div class="info-card">
+              <h3>14-Day Return Window</h3>
+              <p>Unopened items in original factory seal may be returned or exchanged within 14 days of delivery. For any manufacturing defect or transit damage, Aether Studio covers 100% of return courier charges.</p>
+            </div>
+            <div class="info-card">
+              <h3>2-Year Studio Hardware Warranty</h3>
+              <p>Covers battery degradation below 80%, CNC mechanical hinge tolerances, wireless transceiver modules, and LED driver boards with direct unit replacement from our Islamabad hub.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 6: FAQ -->
+    <section class="page-view hidden" data-page="faq">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Knowledge Base</span>
+          <h1>Frequently Asked Questions</h1>
+          <p class="section-sub">Technical details, payment methods, and storefront verification guides.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div id="faq-accordion" class="faq-list"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PAGE 7: PRIVACY & TERMS -->
+    <section class="page-view hidden" data-page="privacy">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Legal &amp; Compliance</span>
+          <h1>Privacy Policy &amp; Terms of Sale</h1>
+          <p class="section-sub">How Aether Studio protects customer checkout records and handles transactional security.</p>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container cards-2">
+          <div class="info-card">
+            <h3>1. Checkout &amp; Data Protection</h3>
+            <p>All checkout transactions operate over encrypted transport protocols. Payment card numbers are never stored on local servers; orders processed via Cash on Delivery or Bank Transfer store only shipping destination details required for courier dispatch.</p>
+          </div>
+          <div class="info-card">
+            <h3>2. Terms of Service &amp; Pricing</h3>
+            <p>All prices are displayed in Pakistani Rupees (PKR) with an instant USD conversion toggle. Inventory counts update automatically at order confirmation to prevent overselling.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ADMIN / STORE MANAGER OVERVIEW -->
+    <section class="page-view hidden" data-page="admin">
+      <div class="page-banner">
+        <div class="container" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <span class="eyebrow">Shopify Store Admin Simulation</span>
+            <h1>Inventory &amp; Order Management</h1>
+            <p class="section-sub">Live product stock tracking and cash-out order ledger for Domain: aether-studio-232201020.myshopify.com</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="resetDemoData()">Reset Demo Stock &amp; Orders</button>
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <h3 style="margin-top:0;">Live Product Inventory</h3>
+          <table class="data-table" style="margin-bottom:2.5rem;">
+            <thead><tr><th>Product</th><th>SKU</th><th>Price</th><th>Stock Level</th><th>Status</th></tr></thead>
+            <tbody id="admin-inventory-body"></tbody>
+          </table>
+
+          <h3>Customer Orders &amp; Cash-Out Ledger</h3>
+          <table class="data-table">
+            <thead><tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Payment Method</th><th>Total</th><th>Status</th></tr></thead>
+            <tbody id="admin-orders-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom:0.85rem;">
+            <div class="brand-emblem">AS</div>
+            <div class="brand-text-wrap">
+              <span class="brand-name">AETHER STUDIO</span>
+              <span class="brand-sub">Shopify Storefront</span>
+            </div>
+          </div>
+          <p style="color:var(--text-muted);font-size:0.86rem;max-width:34ch;">Precision acoustic, mechanical, and workspace hardware built for deep focus.</p>
+          <p style="color:var(--accent-light);font-size:0.8rem;margin-top:0.8rem;">
+            Domain: aether-studio-232201020.myshopify.com<br>
+            Student: Muhammad Hanzala &bull; Roll No: 232201020 &bull; BS CS 7A &bull; Xcit
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><button onclick="navigateTo('home')">Home</button></li>
+            <li><button onclick="navigateTo('shop')">Shop All Products</button></li>
+            <li><button onclick="navigateTo('about')">About Studio</button></li>
+            <li><button onclick="navigateTo('contact')">Contact Us</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <ul class="footer-links">
+            <li><button onclick="navigateTo('shipping')">Shipping &amp; Returns</button></li>
+            <li><button onclick="navigateTo('faq')">FAQ &amp; Warranty</button></li>
+            <li><button onclick="navigateTo('privacy')">Privacy &amp; Terms</button></li>
+            <li><button onclick="navigateTo('admin')">Store Admin &amp; Orders</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Payment &amp; Checkout</h4>
+          <p style="color:var(--text-muted);font-size:0.84rem;margin:0 0 0.8rem;">Supports Cash on Delivery (COD), Credit/Debit Card Test Gateway, and Direct Bank Transfer.</p>
+          <button class="btn btn-secondary btn-sm" onclick="openCartDrawer()">Open Studio Bag</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aether Studio Commerce. All rights reserved.</span>
+        <span>Submitted to Sir Muhammad Usama Asif (muhammed.usamaasif@gmail.com)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div id="cart-backdrop" class="drawer-backdrop hidden" onclick="closeCartDrawer()"></div>
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Your Studio Bag</h3>
+      <button class="icon-close" onclick="closeCartDrawer()">&times;</button>
+    </div>
+    <div class="shipping-progress-box">
+      <div id="shipping-progress-text">Add Rs 25,000 for complimentary shipping</div>
+      <div class="progress-track"><div id="shipping-progress-fill" class="progress-fill"></div></div>
+    </div>
+    <div id="cart-items-list" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div class="promo-row">
+        <input id="promo-input" type="text" class="input-field" placeholder="Promo code (try XCIT10)" style="padding:0.55rem 0.85rem;font-size:0.84rem;">
+        <button class="btn btn-secondary btn-sm" onclick="applyPromoCode()">Apply</button>
+      </div>
+      <div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal-val">Rs 0</strong></div>
+      <div id="cart-discount-row" class="summary-line hidden" style="color:var(--success);"><span>Discount (XCIT10)</span><span id="cart-discount-val">-Rs 0</span></div>
+      <button id="cart-checkout-btn" class="btn btn-primary btn-full" style="margin-top:0.8rem;" onclick="openCheckoutModal()">Proceed to Checkout &amp; Cash Out</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="product-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <button class="icon-close modal-close" onclick="closeProductModal()">&times;</button>
+      <div class="product-modal-grid">
+        <div class="product-modal-img"><img id="pm-image" src="" alt=""></div>
+        <div>
+          <span id="pm-category" class="product-cat"></span>
+          <h2 id="pm-title" style="font-family:var(--font-serif);font-size:2.1rem;font-weight:400;margin:0.3rem 0 0.6rem;line-height:1.15;"></h2>
+          <div id="pm-price" style="font-size:1.35rem;font-weight:700;margin-bottom:0.35rem;"></div>
+          <div id="pm-stock" style="font-size:0.82rem;color:var(--success);margin-bottom:1rem;font-weight:600;"></div>
+          <p id="pm-desc" style="color:var(--text-muted);font-size:0.92rem;margin-bottom:1.1rem;"></p>
+
+          <label style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);font-weight:700;">Select Variant</label>
+          <div id="pm-variants" class="variant-pills"></div>
+
+          <div style="display:flex;gap:0.75rem;align-items:center;margin-bottom:1.25rem;">
+            <label for="pm-qty" style="font-size:0.84rem;color:var(--text-muted);">Qty</label>
+            <input id="pm-qty" type="number" min="1" value="1" class="input-field" style="width:76px;padding:0.55rem;text-align:center;">
+            <button class="btn btn-primary" style="flex:1;" onclick="addFromModal(false)">Add to Bag</button>
+            <button class="btn btn-secondary" onclick="addFromModal(true)">Buy Now</button>
+          </div>
+
+          <ul id="pm-specs" class="spec-list" style="margin:0;border-top:1px solid var(--border);padding-top:1rem;"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT & CASH-OUT MODAL -->
+  <div id="checkout-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <button class="icon-close modal-close" onclick="closeCheckoutModal()">&times;</button>
+
+      <div id="checkout-form-view">
+        <span class="eyebrow">Aether Studio Secure Checkout</span>
+        <h2 style="font-family:var(--font-serif);font-size:2rem;font-weight:400;margin:0.2rem 0 1.4rem;">Shipping &amp; Cash-Out</h2>
+
+        <form id="checkout-form" class="checkout-grid">
+          <div class="checkout-panel">
+            <h4 style="margin-top:0;color:var(--accent-light);">1. Contact &amp; Delivery Address</h4>
+            <div class="form-row-2">
+              <div class="form-group"><label>Full Name</label><input id="co-name" type="text" class="input-field" value="Muhammad Hanzala" required></div>
+              <div class="form-group"><label>Phone Number</label><input id="co-phone" type="tel" class="input-field" value="+92 300 2322010" required></div>
+            </div>
+            <div class="form-group"><label>Email Address</label><input id="co-email" type="email" class="input-field" value="hani75384@gmail.com" required></div>
+            <div class="form-group"><label>Street Address</label><input id="co-address" type="text" class="input-field" value="House 24, Sector F-7/2" required></div>
+            <div class="form-row-2">
+              <div class="form-group"><label>City</label><input id="co-city" type="text" class="input-field" value="Islamabad" required></div>
+              <div class="form-group">
+                <label>Delivery Method</label>
+                <select class="input-field" onchange="setShippingMethod(this.value)">
+                  <option value="standard">Standard Insured Courier (Free &gt; Rs 25K / Rs 450)</option>
+                  <option value="express">Priority Air Express (24-48h — Rs 950)</option>
+                </select>
+              </div>
+            </div>
+
+            <h4 style="margin:1.2rem 0 0.7rem;color:var(--accent-light);">2. Payment &amp; Cash-Out Method</h4>
+            <div class="payment-tabs">
+              <button type="button" class="payment-tab active" data-pay="COD" onclick="setPaymentMethod('COD')">Cash on Delivery</button>
+              <button type="button" class="payment-tab" data-pay="CARD" onclick="setPaymentMethod('CARD')">Card Gateway</button>
+              <button type="button" class="payment-tab" data-pay="BANK" onclick="setPaymentMethod('BANK')">Bank Transfer</button>
+            </div>
+
+            <div id="pay-box-cod" class="payment-detail-box">
+              <strong>Cash on Delivery (COD):</strong> Pay the courier rider in cash when your order arrives at your doorstep. Order confirmation &amp; tracking SMS sent immediately.
+            </div>
+            <div id="pay-box-card" class="payment-detail-box hidden">
+              <div class="form-group"><label>Card Number (Shopify Bogus Test: 4242 4242 4242 4242)</label><input id="co-card-number" type="text" class="input-field" value="4242 4242 4242 4242"></div>
+              <div class="form-row-2">
+                <div class="form-group" style="margin:0;"><label>Expiry</label><input type="text" class="input-field" value="12/28"></div>
+                <div class="form-group" style="margin:0;"><label>CVV</label><input type="text" class="input-field" value="123"></div>
+              </div>
+            </div>
+            <div id="pay-box-bank" class="payment-detail-box hidden">
+              <strong>Direct Bank / Raast IBFT Transfer:</strong><br>
+              Account Title: <strong>Aether Studio Commerce</strong><br>
+              Bank: <strong>Meezan Bank Ltd</strong> &bull; Account / IBAN: <strong>PK36MEZN000232201020</strong>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Complete Order &amp; Cash Out</button>
+          </div>
+
+          <div class="checkout-panel">
+            <h4 style="margin-top:0;color:var(--accent-light);">Order Summary</h4>
+            <div id="co-items" style="margin-bottom:0.85rem;"></div>
+            <div class="summary-line"><span>Subtotal</span><span id="co-subtotal">Rs 0</span></div>
+            <div id="co-discount-line" class="summary-line hidden" style="color:var(--success);"><span>Promo (XCIT10)</span><span id="co-discount">-Rs 0</span></div>
+            <div class="summary-line"><span>Shipping</span><span id="co-shipping">Rs 0</span></div>
+            <div class="summary-line summary-total"><span>Total Due</span><span id="co-total">Rs 0</span></div>
+            <p style="font-size:0.78rem;color:var(--text-muted);margin-top:1rem;">Completing checkout automatically updates live store inventory and records the order in the Store Admin Ledger.</p>
+          </div>
+        </form>
+      </div>
+
+      <div id="checkout-receipt-view" class="hidden" style="text-align:center;padding:1rem 0;">
+        <div class="password-badge" style="border-color:var(--success);color:var(--success);background:rgba(75,181,131,0.14);">Order Confirmed &amp; Stock Updated</div>
+        <h2 style="font-family:var(--font-serif);font-size:2.4rem;font-weight:400;margin:0.4rem 0;">Thank You For Your Order</h2>
+        <p style="color:var(--text-muted);margin-bottom:1.5rem;">Order Reference: <strong id="rc-order-id" style="color:var(--accent-light);"></strong></p>
+        <table class="data-table" style="text-align:left;max-width:640px;margin:0 auto 1.5rem;">
+          <tbody>
+            <tr><td><strong>Customer</strong></td><td id="rc-customer"></td></tr>
+            <tr><td><strong>Delivery Address</strong></td><td id="rc-address"></td></tr>
+            <tr><td><strong>Payment / Cash-Out</strong></td><td id="rc-payment"></td></tr>
+            <tr><td><strong>Purchased Items</strong></td><td id="rc-items"></td></tr>
+            <tr><td><strong>Total Amount</strong></td><td><strong id="rc-total" style="color:var(--accent-light);"></strong></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="closeCheckoutModal(); navigateTo('admin');">View in Store Admin Ledger</button>
+          <button class="btn btn-secondary" onclick="closeCheckoutModal(); navigateTo('home');">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/store.js"></script>
+</body>
+</html>
