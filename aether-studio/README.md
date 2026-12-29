@@ -1,19 +1,16 @@
 # Aether Studio — Shopify E-Commerce Storefront & OS 2.0 Theme
 
 **Student:** Muhammad Hanzala  
-**Roll Number:** `232201020`  
 **Class:** BS CS 7A  
 **University:** Dr. A. Q. Khan Institute of Computer Sciences and Information Technology (KICSIT)  
-**Instructor:** Sir Muhammad Usama Asif (`muhammed.usamaasif@gmail.com`)  
+**Instructor:** Sir Muhammad Usama Asif  
 
-## Live Storefront & Credentials
+## Live Storefront
 - **Live Storefront URL:** https://muhammad-hanzala103.github.io/aether-studio/
 - **Shopify Store Domain:** `aether-studio-232201020.myshopify.com`
-- **Storefront Access Password:** `aether232201020`
 - **Promo Code:** `XCIT10` (10% Studio Discount)
 
 ## Key Features Implemented
-- **Shopify Storefront Password Gate:** Authenticates access using `aether232201020` before revealing the store.
 - **7+ Functional Pages:** Home, Shop/Catalog (with category filtering, search & sort), About Us, Contact Concierge, Shipping & Returns, FAQ & Warranty, Privacy & Terms, plus Store Admin & Order Ledger.
 - **6 Signature Products with Bespoke Studio Photography:**
   1. Aether One ANC Wireless Headphones (`AS-HP-001`) — Rs 44,900

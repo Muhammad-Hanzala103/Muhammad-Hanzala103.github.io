@@ -2,7 +2,6 @@ const STORE_CONFIG = {
   brandName: "AETHER STUDIO",
   domain: "aether-studio-232201020.myshopify.com",
   liveDomain: "muhammad-hanzala103.github.io/aether-studio",
-  storePassword: "aether232201020",
   freeShippingThreshold: 25000,
   promoCode: "XCIT10",
   promoRate: 0.10
@@ -120,8 +119,8 @@ const FAQS = [
     a: "Click 'Add to Bag' on any product or open a product page to select variants. Open your Studio Bag, optionally apply discount code XCIT10 for 10% off, and click 'Proceed to Checkout'. You can complete a live cash-out using Cash on Delivery (COD), the Shopify Bogus/Test Credit Card gateway, or Direct Bank Transfer (IBFT)."
   },
   {
-    q: "What is the Storefront Access Password and Domain?",
-    a: "The store simulates a password-protected Shopify storefront at domain aether-studio-232201020.myshopify.com (and live preview on GitHub Pages). The storefront access password is included in the official student submission for Roll No: 232201020."
+    q: "Do I need a password to open the store?",
+    a: "No. The live preview on GitHub Pages is open to everyone."
   },
   {
     q: "Are these product photographs generic stock photos?",
@@ -199,42 +198,6 @@ function showToast(msg) {
   toast.classList.remove("hidden");
   clearTimeout(window.__toastTimer);
   window.__toastTimer = setTimeout(() => toast.classList.add("hidden"), 2800);
-}
-
-/* Password Gate */
-function checkPasswordGateOnLoad() {
-  const params = new URLSearchParams(window.location.search);
-  if (params.get("locked") === "1") {
-    sessionStorage.removeItem("aether_unlocked");
-  }
-  const unlocked = sessionStorage.getItem("aether_unlocked") === "true";
-  const gate = document.getElementById("password-gate");
-  if (unlocked) {
-    gate.classList.add("hidden");
-  } else {
-    gate.classList.remove("hidden");
-  }
-}
-
-function handlePasswordSubmit(e) {
-  e.preventDefault();
-  const input = document.getElementById("store-password-input");
-  const err = document.getElementById("password-error");
-  if (input.value.trim() === STORE_CONFIG.storePassword) {
-    sessionStorage.setItem("aether_unlocked", "true");
-    document.getElementById("password-gate").classList.add("hidden");
-    err.textContent = "";
-    showToast("Storefront unlocked — Welcome to Aether Studio");
-  } else {
-    err.textContent = "Incorrect storefront password. Please check your submission credentials.";
-  }
-}
-
-function lockStorefront() {
-  sessionStorage.removeItem("aether_unlocked");
-  document.getElementById("store-password-input").value = "";
-  document.getElementById("password-error").textContent = "";
-  document.getElementById("password-gate").classList.remove("hidden");
 }
 
 /* Routing */
@@ -692,7 +655,6 @@ function resetDemoData() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  checkPasswordGateOnLoad();
   renderFeaturedGrid();
   renderCatalogGrid();
   renderFAQs();
@@ -701,7 +663,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const initialHash = window.location.hash.replace("#", "").split("?")[0];
   if (initialHash) navigateTo(initialHash);
 
-  document.getElementById("password-form").addEventListener("submit", handlePasswordSubmit);
   document.getElementById("checkout-form").addEventListener("submit", completeCheckout);
   document.getElementById("contact-form").addEventListener("submit", submitContactForm);
   document.getElementById("catalog-search").addEventListener("input", (e) => {
