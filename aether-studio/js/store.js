@@ -5,15 +5,7 @@ const STORE_CONFIG = {
   storePassword: "aether232201020",
   freeShippingThreshold: 25000,
   promoCode: "XCIT10",
-  promoRate: 0.10,
-  student: {
-    name: "Muhammad Hanzala",
-    rollNumber: "232201020",
-    className: "BS CS 7A",
-    university: "Dr. A. Q. Khan Institute of Computer Sciences and Information Technology (KICSIT)",
-    instructor: "Sir Muhammad Usama Asif",
-    instructorEmail: "muhammed.usamaasif@gmail.com"
-  }
+  promoRate: 0.10
 };
 
 const DEFAULT_PRODUCTS = [
